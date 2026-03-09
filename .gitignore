@@ -1,0 +1,10 @@
+genome/
+*.fastq
+*.bam
+*.sam
+*.gz
+data/*
+!data/.gitkeep
+results/spades_assembly/
+results/quast_report/
+results/*_fastqc*
